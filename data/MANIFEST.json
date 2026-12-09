@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "project": "PhysRule",
+  "dataset_year": 2024,
+  "verification_status": "verified_locally",
+  "description": "Cryptographic provenance manifest for 100% real public ERCOT 2024 market datasets and ERA5 West Texas ambient temperature data (full leap year 2024; verified locally via sim/verify_data.py).",
+  "files": [
+    {
+      "filename": "RTMLZHBSPP_2024.zip",
+      "role": "raw_official_ercot_archive",
+      "bytes": 14288420,
+      "sha256": "cffa1d6011ca8272af9ba3ba0d0afa397d728ea4ce8d05abe96fe3fe6662adac",
+      "source_organization": "Electric Reliability Council of Texas (ERCOT)",
+      "report_name": "Historical RTM Load Zone and Hub Prices (2024)",
+      "emil_id": "NP6-785-ER",
+      "report_type_id": "13061",
+      "doc_id": "1065471230",
+      "publish_date_cst": "2025-01-01T08:18:28-06:00",
+      "download_url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1065471230",
+      "product_page_url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER"
+    },
+    {
+      "filename": "ERCOT_4CP_2024.xlsx",
+      "role": "raw_official_ercot_4cp_report",
+      "bytes": 29812,
+      "sha256": "5440d07ecfee0168f85bb175a54c743b4399b11a64f10e367778e34c5f68701e",
+      "source_organization": "Electric Reliability Council of Texas (ERCOT)",
+      "report_name": "ERCOT Four Coincident Peak Calculations (2024, 4CP20241125.xlsx)",
+      "emil_id": "NP9-83-M",
+      "report_type_id": "13037",
+      "doc_id": "1055377059",
+      "publish_date_cst": "2024-11-25T12:11:04-06:00",
+      "download_url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1055377059",
+      "product_page_url": "https://www.ercot.com/mktinfo/data_agg/4cp"
+    },
+    {
+      "filename": "DAMASMCPC_2024.zip",
+      "role": "raw_official_ercot_as_archive",
+      "bytes": 82321,
+      "sha256": "da9a6c0c2e9936ed7a092f5e53d19e8820fa7cb59fbc6a509370a9bafecd69cc",
+      "source_organization": "Electric Reliability Council of Texas (ERCOT)",
+      "report_name": "Historical DAM Clearing Prices for Capacity (2024)",
+      "emil_id": "NP4-181-ER",
+      "report_type_id": "13091",
+      "doc_id": "1065466940",
+      "publish_date_cst": "2025-01-01T08:01:05-06:00",
+      "download_url": "https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1065466940",
+      "product_page_url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP4-181-ER"
+    },
+    {
+      "filename": "openmeteo_abilene_2024_hourly.json",
+      "role": "raw_era5_reanalysis_ambient_temperature",
+      "bytes": 209879,
+      "sha256": "ba7352753874905f2562e3a3be2ee96422d18a705675dc67096fe106b09c4dd1",
+      "source_organization": "Open-Meteo / ECMWF Copernicus ERA5 Reanalysis",
+      "report_name": "Abilene, TX (32.4487N, -99.7331W, ERCOT LZ_WEST) 2024 Hourly 2m Air Temperature",
+      "download_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.4487&longitude=-99.7331&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&timezone=America%2FChicago",
+      "product_page_url": "https://open-meteo.com/en/docs/historical-weather-api"
+    },
+    {
+      "filename": "ercot_2024_lz_west_15min.csv",
+      "role": "extracted_deterministic_csv",
+      "derived_from": "RTMLZHBSPP_2024.zip",
+      "extraction_filter": "Settlement Point Name == 'LZ_WEST' AND Settlement Point Type == 'LZ' (35,136 intervals, full leap year 2024)",
+      "bytes": 858979,
+      "sha256": "ee55ade9d95116f9c987bad09c44f383eee2d8df6ae6e54a6070dae4a8c45919"
+    }
+  ]
+}

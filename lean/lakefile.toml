@@ -1,0 +1,6 @@
+name = "PhysRule"
+version = "0.1.0"
+defaultTargets = ["PhysRule"]
+
+[[lean_lib]]
+name = "PhysRule"
